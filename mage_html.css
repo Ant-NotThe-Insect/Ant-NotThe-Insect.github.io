@@ -31,8 +31,8 @@ body { background-color:#C9EBD0; background-image: url(rc_images/screenshot_2025
 .textstyle4 { text-align:left; }
 #heading_756977fa { position:absolute; left:12%; top:22%; background:none; font-size:18pt; font-family:Arial, Helvetica, sans-serif; color:#000000; text-align:center; font-weight:bold; text-decoration:underline;  }
 #img_433edc8a { vertical-align: bottom; position:relative; display: inline-block; width:50%; background:none; height:auto;  }
-#label_149edc9c { position:absolute; left:55%; top:29%; width:42%; height:22%; background:none; font-size:12pt; font-family:Arial, Helvetica, sans-serif; color:#000000; text-align:justify;  }
-#menu_6199f115 { box-sizing: border-box; position:absolute; left:0%; top:0%; width:100%; height:60px; text-align:left; background-color:#EBC9DD; background: linear-gradient(to bottom, #A049A8, #EBC9DD); border: 1px solid #000000;  }
+#label_149edc9c { position:absolute; left:51%; top:25%; width:49%; height:31%; background:none; font-size:15pt; font-family:Arial, Helvetica, sans-serif; color:#000000; text-align:center; font-weight:bold;  }
+#menu_6199f115 { box-sizing: border-box; position:absolute; left:0%; top:0%; width:100%; height:60px; text-align:left; background-color:#000000; border: 1px solid #000000;  }
 #menu_6199f115_menualignmentwrapper { position: relative; overflow: visible; height: 100%; }
 .menuholder1 { position: relative; overflow: hidden; width: 100%; height: 100%; }
 .menustyle1 { position:absolute; width:47px; height:60px; left:0px;  }
@@ -40,7 +40,7 @@ body { background-color:#C9EBD0; background-image: url(rc_images/screenshot_2025
 .textstyle5 { font-size:22pt; font-family:Arial, Helvetica, sans-serif; color:#000000;  white-space: nowrap; }
 .menustyle2 { position:absolute; width:225px; height:60px; left:0px;  }
 .menuentry_text2 { position:absolute; top:0px; bottom:0px; left:0px; right:0px; margin-top:auto; margin-bottom:auto; margin-left:auto; margin-right:auto; height:30px;  }
-.textstyle6 { font-size:16pt; font-family:'Arial Black', Gadget, sans-serif; color:#000000; font-weight:bold;  white-space: nowrap; }
+.textstyle6 { font-size:16pt; font-family:'Arial Black', Gadget, sans-serif; color:#FFFFFF; font-weight:bold;  white-space: nowrap; }
 .textstyle7 { font-size:12pt; font-family:'Arial Black', Gadget, sans-serif; color:#FFFFFF; font-weight:bold;  white-space: nowrap; }
 .menustyle3 { position:absolute; width:219px; height:60px; left:225px;  }
 .menustyle4 { position:absolute; width:211px; height:60px; left:444px;  }
